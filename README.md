@@ -9,7 +9,7 @@
 
 ```
 
-Welcome to eeshell! This is a fast, lightweight and highly customizable# command line shell built completely from scratch using the Rust programming language. Whether you are looking for a reliable daily driver or a great starting point to learn how operating system shells work under the hood, eeshell has you covered.
+Welcome to eeshell! This is a fast, lightweight and highly customizable command line shell built completely from scratch using the Rust programming language. Whether you are looking for a reliable daily driver or a great starting point to learn how operating system shells work under the hood, eeshell has you covered.
 
 It relies on the `rustyline` library to provide a premium typing experience, complete with live syntax highlighting, a persistent command history, and a multi-line prompt layout that you can design exactly how you want it.
 
